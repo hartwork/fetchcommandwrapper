@@ -194,7 +194,7 @@ def invoke_aria2(opts, final_uris):
     args.append("--allow-overwrite=true")
     args.append("--max-tries=5")
     args.append("--max-file-not-found=2")
-    args.append("--user-agent=Wget/1.19.1")
+    args.append("--user-agent=Portage (Gentoo, gentoo.org) distfile-fetch")
     args.append("--split=%d" % wanted_connections)
     args.append("--max-connection-per-server=1")
     args.append("--uri-selector=inorder")
